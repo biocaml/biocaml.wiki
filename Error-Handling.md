@@ -1,0 +1,1 @@
+There are several ways to handle errors in OCaml with a trade-off in API complexity and safety. We need to consider this trade-off between different error handling mechanisms, and select the style(s) we prefer. In the following, we summarize the different options.
