@@ -22,7 +22,9 @@ _Cons_: Hard to do any exception handling that takes account of the specific err
 ### Option Type
 Instead of raising an exception, we can return an option type: `val of_file : string -> t option`.  
 _Pros_: Possibility of not getting an answer is encoded in type.  
-_Cons_: It is more difficult to use this function. Must case analyze every call to this function. Once you have many such functions, it becomes unbearable unless you do monadic programming.
+_Cons_: 
+* It is more difficult to use this function. Must case analyze every call to this function. Once you have many such functions, it becomes unbearable unless you do monadic programming.
+* Does not provide information on the cause of the error.
 
 ### Result Type
 The option type is not very informative when an error occurs. You just get `None` but don't know why. The type `('a, 'b) result` represents a possibly correct answer of type `'a`, or an error of type `'b`. Often `'b = string`, and the error is simply a message explaining what went wrong. Other choices are discussed below, but for now let's assume it is `string`. Then, we would define `of_file : string -> (t, string) result)`.  
