@@ -54,6 +54,24 @@ to get an exception-ful version of `Foo`. We can also provide this for the top `
 
 would provide the full library in exception-ful form. This would be the preferred style for script writing where one does not care about error handling. Furthermore, the exception-ful form is now considered to be used only in the case where error handling will not be done. Thus, the exception raised should simply be the built-in `Failure`. Creating the `Exnful` sub-modules should thus be easy as it will require minimal thought. You just have to construct a string that loosely communicates the same information in the error value of the result type.
 
-Now that the `result` type is the default, client code (within Biocaml and externally) will essentially have to be monadic. We consider this reasonable as monadic programming is now mainstream and standard amongst functional programmers. For those still not comfortable with it, there still remain two options: one can case analyze, or use the exception-ful API.
+Now that the `result` type is the default, client code (within Biocaml and externally) will essentially have to be monadic. We consider this reasonable as monadic programming is now mainstream and standard amongst functional programmers. For those still not comfortable with it, there still remain two options: one can case analyze, or use the exception-ful API. Here is an example of how to apply a monadic style with the `result` type. The following code using exceptions:
+```
+val f1 : t -> t'    (* may raise an exception *)
+val f2 : t' -> t''  (* won't raise an exception *)
+
+let r =
+  try
+    f2 (f1 (of_file path))
+  with
+    | ... -> (...)
+    | ... -> (...)
+```
+should be replaced by:
+```
+val f1 : t -> (t',string) result
+val f2 : t' -> t''
+
+let r = Result.(of_file path >>= f1 >> f2)
+```
 
 TO DO: draft proposal for type of error information to use in result types.
