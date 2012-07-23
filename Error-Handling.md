@@ -37,6 +37,18 @@ In exceptions `exception of Error of 'err` and in result types `('a, 'err) resul
 * polymorphic variants - Often there are a handful of different causes of an error. We can use a polymorphic variant constructor for each such possibility. The benefit over normal variants is that these can be created quickly on-the-fly without too much thinking. Also they unify into larger types by type inference, so you end up getting very precise errors without too much work. The disadvantage is the error types get big and start looking scary. Only if you train yourself to ignore them while reading the documentation do you not feel overwhelmed. Very likely to discourage beginners.
 * very specific type - We can also define a very specific type for any given error.
 
+### Exception-ful Function Names
+If exception-ful functions are provided, there are two commonly followed conventions, each useful in different scenarios.
+* For a given module `Foo`, provide all of its exception-ful functions in a sub-module named `Exnful` (or `Exn`), with the same name as the type safe versions. Thus, we would have `Foo.of_file` and `Foo.Exnful.of_file`.  
+_Pros_: One can simply `open Foo.Exnful`, and switch completely to an exception throwing style.  
+_Cons_: When you see `of_file` in your code, you don't easily know what its type is. You have to know if you are in a context where `Foo.Exnful` was opened or not.
+
+* Use different names for exception-ful functions. Thus, we would have `Foo.of_file` and `Foo.of_file_exn`.  
+_Pros_: The name `of_file_exn` clearly indicates that the function may throw an exception. You can selectively use such a function mixed in a context where you are mostly using type safe functions, but want to use an exception-ful version of just one function. You could do this in the above solution too, but the function name would be `Foo.Exnful.of_file`, which is longer.  
+_Cons_: For dirty scripting, you may be happy to work completely in the exception-ful style but that becomes more verbose. Lots of your functions will have the `_exn` suffix on them. This requires more typing and looks messier. Adding the suffix is a manual way of doing what the sub-module solution is doing in a more structured way. If we choose to call the sub-module just `Exn`, then the choice is between `of_file_exn` and `Exn.of_file`. In other words, the choice becomes whether to suffix with "_exn" or prefix with "Exn." every function name, which is the exact same number of characters.
+
+Of course it would be possible to support both of the above, but that is more work. It is likely that the two solutions will not remain in sync. Inevitably we will forget to include an _exn function in the Exnful module and vice versa.
+
 # Proposal
 Given the above discussion, we propose:
 * Use result types by default.
