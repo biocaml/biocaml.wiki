@@ -4,5 +4,6 @@ Developer Topics:
 * [Git Branches](https://github.com/biocaml/biocaml/wiki/Branches)
 * [Error Handling](https://github.com/biocaml/biocaml/wiki/Error-Handling)
 * [Streaming Interface for Linear Structures](https://github.com/biocaml/biocaml/wiki/Streaming-Interface)
+* [Coding Style Guide](https://github.com/biocaml/biocaml/wiki/Coding-Style-Guide)
 * [Documentation Style Guide](https://github.com/biocaml/biocaml/wiki/Documentation-Style-Guide)
 * [Related Projects](https://github.com/biocaml/biocaml/wiki/Related-Projects)
