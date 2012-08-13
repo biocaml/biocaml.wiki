@@ -5,8 +5,8 @@ This page explains how to see and remove trailing white space in your favorite e
 You can see trailing white space in a special color, for example red:
 
     (face-spec-set 'trailing-whitespace
-	           '((((class color) (type tty)) (:background "blue"))
-	    	     (((class color) (background light))(:background "indian red"))
+                   '((((class color) (type tty)) (:background "blue"))
+                     (((class color) (background light))(:background "indian red"))
                      (((class color) (background dark)) (:background "indian red"))
                      ))
 
