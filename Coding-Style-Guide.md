@@ -4,7 +4,7 @@ The following guidelines should be followed for all contributions to Biocaml. Th
 Please respect the [Caml programming guidelines](http://caml.inria.fr/resources/doc/guides/guidelines.en.html) except at laces you have a good reason not to.  In particular:
 - for readability on all devices, lines of code and comments should _not_ go beyond the 80th column;
 - tabs should not be used;
-- trailing white space should be removed;
+- [trailing white space](trailing white space) should be removed;
 - regular indentation is by **2** spaces;
 - indent `let x = e1 in e2` as
 	<pre>
