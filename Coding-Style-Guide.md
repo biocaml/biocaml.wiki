@@ -1,5 +1,19 @@
 The following guidelines should be followed for all contributions to Biocaml. This will assure API uniformity, an essential requirement for a large library with many users. Some of our coding style guidelines follow those of [Core](https://ocaml.janestreet.com/?q=node/28).
 
+**General**
+Please respect the [Caml programming guidelines](http://caml.inria.fr/resources/doc/guides/guidelines.en.html) except at laces you have a good reason not to.  In particular:
+- for readability on all devices, lines of code and comments should go beyond the 80th column;
+- tabs should not be used;
+- trailing white space should be removed;
+- regular indentation is by 2 spaces;
+- indent `let x = e1 in e2` as
+	<pre>
+	let x = e1 in
+	e2
+	</pre>
+- do not use `let _ = e1 in e2`, prefer `e1; e2` (use `ignore(e1)` if `e1` returns a value);
+- prefer pattern matching to `List.nth` whenever possible.
+
 **t comes first**  
 Many functions primarily regard a data type t, and take additional arguments. For example, `List.fold_left` and `List.map`. It is often useful to have the `t` come first and often last, but there is no best choice. The guideline is to have the t come first. The main benefit of this is that we avoid thinking about the issue again.
 
