@@ -15,7 +15,7 @@ The directory structure of the biocaml code repository is described here.
   * `lib` - root of the library API
      * `biocaml_foo.ml[i]` - signature and implementation of module Biocaml_foo
      * `biocaml.ml` - manually packs modules into top-level Biocaml module. Simply renames all modules Biocaml_foo to Foo
-     * `biocaml_internal_foo.ml[i]` - signature and implementation of modules intended for internal use only. Clients should not use these, and they are not packed into the Biocaml_internal_pervasives module instead of into Biocaml.
+     * `biocaml_internal_foo.ml[i]` - signature and implementation of modules intended for internal use only. Clients should not use these, and they are packed into the Biocaml_internal_pervasives module instead of into Biocaml.
      * `biocaml_internal_pervasives.ml[i]` - standard library to use internally within Biocaml. It opens Core.Std and adds some features we would like to use across our code. All biocaml_foo.ml files should start with `open Biocaml_internal_pervasives`.
 
   * `app` - command line applications. Each file here corresponds to a compiled command line application.
