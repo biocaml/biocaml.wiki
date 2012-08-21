@@ -6,3 +6,6 @@ Small OCaml bioinformatics library. Last commit was in Nov 2011 and before that 
 
 * [MEDIT](http://www.medit.fr/)  
 MEDIT develops [SuMo, an advanced bioinformatic system](http://mjambon.com/phd.html) for the analysis of protein 3D structures and the identification of drug-design targets. SuMo is written entirely in OCaml and provides interfaces to several commercial molecular-modelling packages.
+
+* [POY](http://research.amnh.org/scicomp/scripts/download.php)  
+POY is a phylogenetic analysis program written in OCaml, consisting of ~100,000 LOC. It has been under development since the late 1990's in the laboratory of Ward Wheeler at the American Museum of Natural History in New York City. [Google code site](http://code.google.com/p/poy4/).
