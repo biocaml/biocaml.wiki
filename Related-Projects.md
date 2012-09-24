@@ -9,3 +9,9 @@ MEDIT develops [SuMo, an advanced bioinformatic system](http://mjambon.com/phd.h
 
 * [POY](http://research.amnh.org/scicomp/scripts/download.php)  
 POY is a phylogenetic analysis program written in OCaml, consisting of ~100,000 LOC. It has been under development since the late 1990's in the laboratory of Ward Wheeler at the American Museum of Natural History in New York City. [Google code site](http://code.google.com/p/poy4/).
+
+* [mlin-ocaml-genomics](https://github.com/mlin/mlin-ocaml-genomics)  
+Mike Lin's OCaml library for genomics.
+
+* [PhyloCSF](http://compbio.mit.edu/PhyloCSF)  
+GitHub repo is [here](https://github.com/mlin/PhyloCSF) and the publication is [here](http://bioinformatics.oxfordjournals.org/content/27/13/i275.abstract).
