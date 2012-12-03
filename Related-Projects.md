@@ -15,3 +15,6 @@ Mike Lin's OCaml library for genomics.
 
 * [PhyloCSF](http://compbio.mit.edu/PhyloCSF)  
 GitHub repo is [here](https://github.com/mlin/PhyloCSF) and the publication is [here](http://bioinformatics.oxfordjournals.org/content/27/13/i275.abstract).
+
+* [Erick Matsen](http://matsen.fhcrc.org/)  
+Phylogeneticist with multiple software in OCaml. See [his GitHub page](https://github.com/matsen).
