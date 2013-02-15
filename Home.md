@@ -8,3 +8,4 @@ Developer Topics:
 * [Coding Style Guide](https://github.com/biocaml/biocaml/wiki/Coding-Style-Guide)
 * [Documentation Style Guide](https://github.com/biocaml/biocaml/wiki/Documentation-Style-Guide)
 * [Related Projects](https://github.com/biocaml/biocaml/wiki/Related-Projects)
+* Ideas for the [Future](https://github.com/biocaml/biocaml/wiki/Future)
