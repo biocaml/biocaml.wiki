@@ -9,3 +9,4 @@ Developer Topics:
 * [[Documentation Style Guide]]
 * [[Related Projects]]
 * Ideas for the [[Future]]
+* [[Release Instructions]]
