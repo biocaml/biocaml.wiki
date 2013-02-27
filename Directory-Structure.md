@@ -26,5 +26,3 @@ The directory structure of the biocaml code repository is described here.
      * `data` contains test data files needed by above tests
 
   * `lwt_tests` - tests for the optional lwt-compatible functionality of biocaml
-
-  * `etc` - configuration files. Various files needed by the build system go here. This directory is under `src` because these files are used to generate other files.
