@@ -1,7 +1,7 @@
 The following guidelines should be followed for all contributions to Biocaml. This will assure API uniformity, an essential requirement for a large library with many users. Some of our coding style guidelines follow those of [Core](https://ocaml.janestreet.com/?q=node/28).
 
 **General**
-Please respect the [Caml programming guidelines](http://caml.inria.fr/resources/doc/guides/guidelines.en.html) except at laces you have a good reason not to.  In particular:
+Please respect the [Caml programming guidelines](http://caml.inria.fr/resources/doc/guides/guidelines.en.html) except at places you have a good reason not to.  In particular:
 - for readability on all devices, lines of code and comments should _not_ go beyond the 80th column;
 - tabs should not be used;
 - [trailing white space](trailing white space) should be removed;
