@@ -34,7 +34,7 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
         git tag -a vX.Y.Z -m "Version X.Y.Z"
 
-1. Run `git push` to push the commits and tag to the main repo. At this point, the release is official and cannot be undone.
+1. Run `git push --tags` to push the commits and tag to the main repo. At this point, the release is official and cannot be undone.
 
 1. Update biocaml.org:
     * Transfer the tarball and md5sum file to biocaml.org/downloads/.
