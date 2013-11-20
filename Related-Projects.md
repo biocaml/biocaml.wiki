@@ -18,3 +18,5 @@ GitHub repo is [here](https://github.com/mlin/PhyloCSF) and the publication is [
 
 * [Erick Matsen](http://matsen.fhcrc.org/)  
 Phylogeneticist with multiple software in OCaml. See [his GitHub page](https://github.com/matsen).
+
+* [GEM Library](http://algorithms.cnag.cat/wiki/The_GEM_library)
