@@ -14,7 +14,7 @@ An official tarball is generated for every release. The name of the tarball is `
 ## Release Checklist
 Releases are permanent. A release can never be undone once a git tag is pushed and a tarball with its checksum is publicly provided. A new release must be made if even the most minor change is required. Thus, the following steps should be carefully followed when making an official release:
 
-1. Test the code on a variety of platforms to make sure it builds correctly.
+1. Test the code on a variety of platforms to make sure it builds correctly. For example, push to GitHub and make sure the Travis builds all succeed.
 
 1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one. Commit the changes to this file.
 
