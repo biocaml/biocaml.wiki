@@ -7,7 +7,7 @@ where `X`, `Y`, and `Z` are the major, minor, and build numbers, respectively. T
 
 Release numbers are also used unofficially, e.g. the name of a git branch or the version assumed in development. In these cases, we often replace `.Z` with `-dev` to indicate that this is the development version of what is eventually to become release `X.Y.0`. If necessary, we may also use `X.Y.Z-dev` to indicate the development of release `X.Y.Z`.
 
-A git tag is assigned to official releases with the syntax `X.Y.Z`.
+A git tag is assigned to official releases with the syntax `vX.Y.Z`.
 
 An official tarball is generated for every release. The name of the tarball is `biocaml-X.Y.Z.tar.gz`, and the md5 checksum of this tarball is provided in a corresponding file named `biocaml-X.Y.Z.tar.gz.md5`. Other formats besides `tar.gz` may be provided.
 
@@ -27,7 +27,7 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
 1. Tag the commit
 
-        git tag -a X.Y.Z -m "biocaml X.Y.Z"
+        git tag -a vX.Y.Z -m "biocaml X.Y.Z"
 
 1. Run `git push --tags` to push the commits and tag to the main repo. At this point, the release is official and cannot be undone.
 
