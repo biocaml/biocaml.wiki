@@ -16,7 +16,7 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
 1. Test the code on a variety of platforms to make sure it builds correctly. For example, push to GitHub and make sure the Travis builds all succeed.
 
-1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one. Commit the changes to this file.
+1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one.
 
 1. Update OMakeroot. Set correct version in the format defined above.
 
