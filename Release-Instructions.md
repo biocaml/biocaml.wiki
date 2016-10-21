@@ -36,11 +36,10 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 1. Publish in opam:
     
         opam-publish prepare biocaml.X.Y.Z https://github.com/biocaml/biocaml/archive/vX.Y.Z.tar.gz
+        opam-publish submit biocaml.0.5.0
 
 1. Update biocaml.org:
     * Transfer the tarball and md5sum file to biocaml.org/downloads/.
     * Run `make doc`. Transfer the generated documentation to biocaml.org/doc/.
     * Update the Downloads and Documentation sections with information on the new release.
-
-1. Create an opam package and push to the main [opam-repository](https://github.com/ocamlpro/opam-repository).
 
