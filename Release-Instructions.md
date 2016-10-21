@@ -35,7 +35,7 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
 1. Publish in opam:
     
-    opam-publish prepare biocaml.X.Y.Z https://github.com/biocaml/biocaml/archive/vX.Y.Z.tar.gz
+        opam-publish prepare biocaml.X.Y.Z https://github.com/biocaml/biocaml/archive/vX.Y.Z.tar.gz
 
 1. Update biocaml.org:
     * Transfer the tarball and md5sum file to biocaml.org/downloads/.
