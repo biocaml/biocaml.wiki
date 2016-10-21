@@ -16,13 +16,13 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
 1. Test the code on a variety of platforms to make sure it builds correctly. For example, push to GitHub and make sure the Travis builds all succeed.
 
-1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one.
+1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one. Commit in master
 
-1. Update OMakeroot. Set correct version in the format defined above.
+1. Update version in `myocamlbuild.ml` and `opam`.
 
 1. Commit the release. Assuming the release being made is `X.Y.Z`, run
 
-        git add OMakeroot Changes
+        git add myocamlbuild.ml opam
         git commit -m "release version X.Y.Z"
 
 1. Tag the commit
@@ -31,6 +31,12 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
 1. Run `git push --tags` to push the commits and tag to the main repo. At this point, the release is official and cannot be undone.
 
+1. Go to github release page and create a new release of name X.Y.Z
+
+1. Publish in opam:
+    
+    opam-publish prepare biocaml.X.Y.Z https://github.com/biocaml/biocaml/archive/vX.Y.Z.tar.gz
+
 1. Update biocaml.org:
     * Transfer the tarball and md5sum file to biocaml.org/downloads/.
     * Run `make doc`. Transfer the generated documentation to biocaml.org/doc/.
@@ -38,4 +44,3 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
 1. Create an opam package and push to the main [opam-repository](https://github.com/ocamlpro/opam-repository).
 
-1. Update OMakeroot. Set version to `X.Y-dev`, where `X.Y` represents the next release being targeted. Commit this change with a message like "begin work on vX.Y". Thus, the version number in OMakeroot should be set to an official release `X.Y.Z` in exactly one commit, the one tagged as `X.Y.Z`.
