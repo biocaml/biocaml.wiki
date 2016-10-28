@@ -18,7 +18,7 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 
 1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one. Commit in master
 
-1. Update version in `myocamlbuild.ml` and `opam`.
+1. Update version in `myocamlbuild.ml` and `opam`. If additional work (and corresponding commits) are needed, create a branch named release-X.Y.Z to follow release-specific commits.
 
 1. Commit the release. Assuming the release being made is `X.Y.Z`, run
 
@@ -36,7 +36,7 @@ Releases are permanent. A release can never be undone once a git tag is pushed a
 1. Publish in opam:
     
         opam-publish prepare biocaml.X.Y.Z https://github.com/biocaml/biocaml/archive/vX.Y.Z.tar.gz
-        opam-publish submit biocaml.0.5.0
+        opam-publish submit biocaml.X.Y.Z
 
 1. Update biocaml.org:
     * Transfer the tarball and md5sum file to biocaml.org/downloads/.
