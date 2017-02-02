@@ -22,7 +22,7 @@ Releases are permanent. A release cannot be undone once a git tag is pushed and 
 
 1. Tag the commit
 
-        git tag -a vX.Y.Z -m "biocaml X.Y.Z"
+        git tag -a biocaml-X.Y.Z -m "biocaml X.Y.Z"
 
 1. Run `git push origin vX.Y.Z` and `git push origin biocaml-X.Y.Z` to push the branch and tag.
 
