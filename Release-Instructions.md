@@ -1,36 +1,36 @@
 ## Release Numbering
-Official Biocaml releases follow the scheme
+Official Biocaml releases follow the version naming scheme
 
     X.Y.Z
 
 where `X`, `Y`, and `Z` are the major, minor, and build numbers, respectively. There is no guarantee that we will follow the requirements of [Semantic Versioning](http://semver.org/).
 
-Release numbers are also used unofficially, e.g. the name of a git branch or the version assumed in development. In these cases, we often replace `.Z` with `-dev` to indicate that this is the development version of what is eventually to become release `X.Y.0`. If necessary, we may also use `X.Y.Z-dev` to indicate the development of release `X.Y.Z`.
+Release numbers are also used unofficially, e.g. the name of a git branch or the version assumed in development. In these cases, we often set `.Z` to `-dev` to indicate that this is the development version of what is eventually to become release `X.Y.0`. If necessary, we may also use `X.Y.Z-dev` to indicate the development of release `X.Y.Z`.
 
-A git tag is assigned to official releases with the syntax `biocaml-X.Y.Z`.
+A git tag is assigned to official releases with the syntax `X.Y.Z`.
 
-An official tarball is generated for every release. The name of the tarball is `biocaml-X.Y.Z.tar.gz`. Other formats besides `tar.gz` may be provided.
+GitHub automatically provides a `.tar.gz` file for each git tag, and we use this as the official tarball for the corresponding release. The name of the tarball is `X.Y.Z.tar.gz` and the extracted directory will be `biocaml-X.Y.Z.tar.gz`. (A tarball name of `biocaml-X.Y.Z.tar.gz` seems more sensible, but we can't change this.)
 
 ## Release Checklist
-Releases are permanent. A release cannot be undone once a git tag is pushed and a tarball with its checksum is publicly provided. A new release must be made if even the most minor change is required. Thus, the following steps should be carefully followed when making an official release:
+Releases are permanent. A release cannot be undone once it is pushed to opam. A new release must be made if even a minor change is required. Thus, the following steps should be carefully followed when making an official release:
 
 1. Test the code on a variety of platforms to make sure it builds correctly. For example, push to GitHub and make sure the Travis builds all succeed.
 
 1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one. Commit in `master`.
 
-1. Create a branch named `vX.Y.Z`. Update version in `myocamlbuild.ml` and commit to this branch with message "biocaml X.Y.Z". This branch should be kept forever and never merged to master.
+1. Create a branch named `vX.Y.Z`. Update version in `myocamlbuild.ml` and commit to this branch with message "biocaml X.Y.Z". This branch should be kept forever and never merged to master. (Note a branch name of `X.Y.Z` is technically feasible but some git commands then get more confusing because of confusion between the branch and tag of the same name.)
 
 1. Tag the commit
 
-        git tag -a biocaml-X.Y.Z -m "biocaml X.Y.Z"
+        git tag -a X.Y.Z -m "biocaml X.Y.Z"
 
-1. Run `git push origin vX.Y.Z` and `git push origin biocaml-X.Y.Z` to push the branch and tag.
+1. Run `git push origin vX.Y.Z` and `git push origin X.Y.Z` to push the branch and tag.
 
 1. Go to GitHub's release page for this repo and create a new release named "biocaml X.Y.Z".
 
 1. Publish in opam:
     
-        opam-publish prepare biocaml.X.Y.Z https://github.com/biocaml/biocaml/archive/biocaml-X.Y.Z.tar.gz
+        opam-publish prepare biocaml.X.Y.Z https://github.com/biocaml/biocaml/archive/X.Y.Z.tar.gz
         opam-publish submit biocaml.X.Y.Z
 
   If opam's tests pass and the pull request is merged, the release is official and cannot be undone.
