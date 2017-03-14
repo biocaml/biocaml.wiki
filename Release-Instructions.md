@@ -18,13 +18,13 @@ Releases are permanent. A release cannot be undone once it is pushed to opam. A 
 
 1. Update Changes file. Add a section for the release, following the syntax of previous sections. Summarize the main changes in this release since the last one. Commit in `master`.
 
-1. Create a branch named `vX.Y.Z`. Update version in `myocamlbuild.ml` and commit to this branch with message "biocaml X.Y.Z". This branch should be kept forever and never merged to master. (Note a branch name of `X.Y.Z` is technically feasible but some git commands then get more confusing because of confusion between the branch and tag of the same name.)
+1. Create a branch named `release-X.Y.Z`. Update version in `myocamlbuild.ml` and commit to this branch with message "biocaml X.Y.Z". This branch should be kept forever and never merged to master. (Note a branch name of `X.Y.Z` is technically feasible but some git commands then get more confusing because there is a branch and tag of the same name.)
 
 1. Tag the commit
 
         git tag -a X.Y.Z -m "biocaml X.Y.Z"
 
-1. Run `git push origin vX.Y.Z` and `git push origin X.Y.Z` to push the branch and tag.
+1. Run `git push origin release-X.Y.Z` and `git push origin X.Y.Z` to push the branch and tag.
 
 1. Go to GitHub's release page for this repo and create a new release named "biocaml X.Y.Z".
 
